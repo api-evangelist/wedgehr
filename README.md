@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-WedgeHR is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+WedgeHR is a one-way (asynchronous) video interviewing platform operated by Competitive Wedge LLC. Job seekers record short video responses when it suits them and hiring teams review, screen and collaborate on candidates on their own schedule, cutting scheduling delays and candidate ghosting. It serves restaurants, home services, franchises, healthcare, retail, hospitality, staffing and banking employers, and connects to applicant tracking systems through native ATS integrations, Chrome/Edge browser extensions, Zapier and what its integrations page describes as open API access.
+
+**Areas:** Company · Human Resources · Recruiting · Video Interviews · Hiring · Applicant Tracking · SaaS
+
+## WedgeHR on APIs.io
+
+Everything profiled for WedgeHR is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wedgehr/](https://apis.io/providers/wedgehr/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [WedgeHR Developer API](https://apis.io/apis/wedgehr/wedgehr-developer-api/) — The WedgeHR Developer API, described on the WedgeHR integrations page as providing access for custom workflows and systems so developers can build tailored…
+- [WedgeHR MCP Server](https://apis.io/apis/wedgehr/wedgehr-mcp-server/) — Remote MCP connector (Streamable HTTP, OAuth sign-in with a WedgeHR login) documented in the WedgeHR help center. Per the docs it lets an AI assistant check…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WedgeHR Authentication](https://apis.io/security/wedgehr/wedgehr-authentication/)
+- [WedgeHR Domain Security](https://apis.io/security/wedgehr/wedgehr-domain-security/)
+- [WedgeHR Trust Center](https://apis.io/security/wedgehr/wedgehr-trust-center/)
+- [WedgeHR Vulnerability Disclosure](https://apis.io/security/wedgehr/wedgehr-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WedgeHR Plans Pricing](https://apis.io/plans/wedgehr/wedgehr-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [WedgeHR Rate Limits](https://apis.io/rate-limits/wedgehr/wedgehr-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://wedgehr.com/)
+- [Getting started](https://help.wedgehr.com/category/84-getting-started)
+- [Pricing](https://wedgehr.com/pricing)
+- [Sign up](https://app.wedgehr.com/get-started)
+- [Support](https://help.wedgehr.com/)
+- [Blog](https://wedgehr.com/blog/)
+- [Security](https://wedgehr.com/security)
+- [Compliance](https://wedgehr.com/security)
+- [Terms of service](https://wedgehr.com/terms-of-service)
+- [Privacy policy](https://wedgehr.com/privacy-policy)
+- [GitHub](https://github.com/wedgehr)
+- [Status](https://status.wedgehr.com/)
+
+## API Evangelist rating
+
+**Kin Score 38.6** — thin · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 71.9 |
+
+**Agent readiness 27.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 43.1** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wedgehr/](https://apis.io/providers/wedgehr/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WedgeHR: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wedgehr/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
